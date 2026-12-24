@@ -1,0 +1,14 @@
+cat << 'EOF' > .gitignore
+__pycache__/
+*.pyc
+*.out
+*.err
+*.log
+*.h5
+*.csv
+*.npy
+*.pt
+data/
+results/
+.env
+EOF
